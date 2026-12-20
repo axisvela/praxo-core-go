@@ -1,10 +1,10 @@
-module github.com/axisvela/praxo-core/adapters/a2a
+module github.com/axisvela/praxo-core-go/adapters/a2a
 
 go 1.26.0
 
 require (
 	github.com/a2aproject/a2a-go/v2 v2.7.0
-	github.com/axisvela/praxo-core/v2 v2.16.0
+	github.com/axisvela/praxo-core-go/v2 v2.16.0
 	google.golang.org/grpc v1.83.2
 )
 
@@ -20,4 +20,4 @@ require (
 	google.golang.org/protobuf v1.36.11 // indirect
 )
 
-replace github.com/axisvela/praxo-core/v2 => ../..
+replace github.com/axisvela/praxo-core-go/v2 => ../..

@@ -151,7 +151,7 @@ func TestPrivacyFileDiscovery(t *testing.T) {
 	}
 	t.Cleanup(func() { _ = os.Remove(name) })
 	wanted := map[string]bool{
-		filepath.Join(root, "VERSION"): false,
+		filepath.Join(moduleRoot(t), "VERSION"): false,
 		name:                           false,
 	}
 	for _, path := range workingTreeFiles(t) {

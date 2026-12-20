@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os/exec"
 
-	"github.com/axisvela/praxo-core/v2/pkg/plugin"
+	"github.com/axisvela/praxo-core-go/v2/pkg/plugin"
 )
 
 // Start spawns the plugin process, installs the platform resource supervisor,

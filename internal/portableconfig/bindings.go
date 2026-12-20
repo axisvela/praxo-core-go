@@ -4,9 +4,9 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/axisvela/praxo-core/v2/pkg/model"
-	"github.com/axisvela/praxo-core/v2/pkg/policy"
-	"github.com/axisvela/praxo-core/v2/pkg/tool"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/policy"
+	"github.com/axisvela/praxo-core-go/v2/pkg/tool"
 )
 
 // ModelHints are non-secret model settings declared by the definition. A host

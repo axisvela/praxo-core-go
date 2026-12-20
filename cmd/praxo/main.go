@@ -7,7 +7,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/axisvela/praxo-core/v2/internal/portableconfig"
+	"github.com/axisvela/praxo-core-go/v2/internal/portableconfig"
 )
 
 var implementationContracts = map[string]string{

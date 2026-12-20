@@ -3,6 +3,7 @@ package portableconfigtest
 import (
 	"context"
 	"encoding/json"
+	"os"
 	"os/exec"
 	"path/filepath"
 	"reflect"
@@ -10,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/axisvela/praxo-core/v2/tests/portable-config/scenario"
+	"github.com/axisvela/praxo-core-go/v2/tests/portable-config/scenario"
 )
 
 var scenarios = []string{"named-allow", "policy-deny", "late-registration"}
@@ -33,7 +34,13 @@ func TestTranscriptsMatchPython(t *testing.T) {
 	if python == "" {
 		t.Skip("python not available for cross-language comparison")
 	}
+	if _, err := os.Stat(filepath.Join(root, "language", "python")); err != nil {
+		t.Skip("python Core checkout not present for cross-language comparison")
+	}
 	script := filepath.Join(root, "tests", "portable-config", "python-transcript.py")
+	if _, err := os.Stat(script); err != nil {
+		script = filepath.Join(root, "language", "go", "tests", "portable-config", "python-transcript.py")
+	}
 	for _, name := range scenarios {
 		t.Run(name, func(t *testing.T) {
 			want, err := scenario.Run(name, root)

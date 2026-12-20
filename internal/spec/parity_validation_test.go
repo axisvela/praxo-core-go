@@ -7,7 +7,7 @@ import (
 	"testing"
 )
 
-const splitParityAPI = `### github.com/axisvela/praxo-core/v2/pkg/agent
+const splitParityAPI = `### github.com/axisvela/praxo-core-go/v2/pkg/agent
 Agent documentation mentions Phantom, but does not declare it.
 type Agent struct {
 	Model model.Model
@@ -29,7 +29,7 @@ const (
 var (
 	ErrStopped = errors.New("stopped")
 )
-### github.com/axisvela/praxo-core/v2/pkg/model
+### github.com/axisvela/praxo-core-go/v2/pkg/model
 type Model interface{}
 `
 
@@ -42,7 +42,7 @@ func TestValidateSplitParity(t *testing.T) {
 		{"idiomatic mapping", "| `agent.Agent` | `run_agent` | parity | P1 |", ""},
 		{"alias", "| `agent.Alias` | `AgentOptions`, `run_agent` | partial | P1 |", ""},
 		{"qualified package", "| `pkg/agent.Agent` | `Agent` | parity | P1 |", ""},
-		{"module qualified", "| `github.com/axisvela/praxo-core/v2/pkg/agent.Agent` | `Agent` | parity | P1 |", ""},
+		{"module qualified", "| `github.com/axisvela/praxo-core-go/v2/pkg/agent.Agent` | `Agent` | parity | P1 |", ""},
 		{"qualified method", "| `agent.Agent.Run` | `run` | parity | P1 |", ""},
 		{"generic receiver", "| `agent.Chain.Invoke` | `invoke` | parity | P1 |", ""},
 		{"generic function receiver", "| `agent.Func.Invoke` | `invoke` | parity | P1 |", ""},

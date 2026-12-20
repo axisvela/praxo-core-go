@@ -5,7 +5,7 @@ events API. It uses the protocol directly, so it does not import the heavier
 Harmovela Go module.
 
 ```bash
-go get github.com/axisvela/praxo-core/adapters/harmovela@v0.1.0
+go get github.com/axisvela/praxo-core-go/adapters/harmovela@v0.1.0
 ```
 
 ```go

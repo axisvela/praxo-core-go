@@ -1,4 +1,4 @@
-### github.com/axisvela/praxo-core/v2/pkg/agent
+### github.com/axisvela/praxo-core-go/v2/pkg/agent
 packages under one stable API.
 
 Capability packages:
@@ -322,7 +322,7 @@ type ToolResult = agenttypes.ToolResult
 type ToolSelector = agentmiddleware.ToolSelector
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/context
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/context
 
 
 CONSTANTS
@@ -372,7 +372,7 @@ type Offloader interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/delegation
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/delegation
 
 
 VARIABLES
@@ -455,7 +455,7 @@ type SubagentTask struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/evaluation
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/evaluation
 
 
 VARIABLES
@@ -495,7 +495,7 @@ type Rubric struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/hitl
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/hitl
 
 
 VARIABLES
@@ -529,7 +529,7 @@ type InterruptDecision struct {
 type InterruptHandler func(ctx context.Context, interrupt Interrupt) (InterruptDecision, error)
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/middleware
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/middleware
 
 
 VARIABLES
@@ -657,7 +657,7 @@ type ToolSelector interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/stream
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/stream
 
 
 TYPES
@@ -682,7 +682,7 @@ type StreamPart struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/types
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/types
 packages. Products should normally import pkg/agent, which re-exports these
 names.
 
@@ -773,7 +773,7 @@ type ToolResult struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/checkpoint
+### github.com/axisvela/praxo-core-go/v2/pkg/checkpoint
 used to resume a run without re-applying committed effects.
 
 VARIABLES
@@ -859,7 +859,7 @@ type Store interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/conformance
+### github.com/axisvela/praxo-core-go/v2/pkg/conformance
 
 Implementations can call the Check functions from their own tests to verify
 behavior that the interface documentation requires. The checks use only the
@@ -957,7 +957,7 @@ type ToolCase struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/event
+### github.com/axisvela/praxo-core-go/v2/pkg/event
 
 TYPES
 
@@ -1001,7 +1001,7 @@ type Sink interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/flow
+### github.com/axisvela/praxo-core-go/v2/pkg/flow
 
 TYPES
 
@@ -1027,7 +1027,7 @@ type Runnable[I, O any] interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/formatter
+### github.com/axisvela/praxo-core-go/v2/pkg/formatter
 OpenCode's format/ system 锟?auto-detects formatters from config files.
 
 FUNCTIONS
@@ -1061,7 +1061,7 @@ func NewWatch(dir string) *WatchFormat
 func (w *WatchFormat) FormatAll() ([]string, error)
 
 
-### github.com/axisvela/praxo-core/v2/pkg/httpclient
+### github.com/axisvela/praxo-core-go/v2/pkg/httpclient
 adapters and provider clients.
 
 CONSTANTS
@@ -1117,7 +1117,7 @@ type Response struct {
 func (r *Response) DecodeJSON(out any) error
 
 
-### github.com/axisvela/praxo-core/v2/pkg/memory
+### github.com/axisvela/praxo-core-go/v2/pkg/memory
 
 TYPES
 
@@ -1176,7 +1176,7 @@ type Store interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/model
+### github.com/axisvela/praxo-core-go/v2/pkg/model
 
 CONSTANTS
 
@@ -1331,7 +1331,7 @@ type Usage struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/plugin
+### github.com/axisvela/praxo-core-go/v2/pkg/plugin
 
 It is the L5 (agent runtime) boundary for privileged runtime plugins that
 extend tools, model providers, policy, memory, and sandbox execution.
@@ -1711,7 +1711,7 @@ const (
 	TrustUnsigned TrustProfile = "unsigned"
 )
 
-### github.com/axisvela/praxo-core/v2/pkg/plugin/bridge
+### github.com/axisvela/praxo-core-go/v2/pkg/plugin/bridge
 It owns no lifecycle, trust, or policy decisions. Use it for pkg/plugin.Host
 implementations; use tool.Gateway for product-owned external gateways such as
 Janus.
@@ -1801,7 +1801,7 @@ func (t *Tool) Invoke(ctx context.Context, args map[string]any) (any, error)
 func (t *Tool) Name() string
 
 
-### github.com/axisvela/praxo-core/v2/pkg/plugin/host/process
+### github.com/axisvela/praxo-core-go/v2/pkg/plugin/host/process
 it runs a runtime plugin as a child process and mediates typed invocations over
 a local authenticated JSON-Lines channel on the child's stdio. The channel
 is authenticated by a per-process random token provisioned to the child via
@@ -1913,7 +1913,7 @@ type Response struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/plugin/host/wasm
+### github.com/axisvela/praxo-core-go/v2/pkg/plugin/host/wasm
 runs a runtime plugin as an isolated wazero WASM/WASI module and mediates typed
 invocations over JSON-Lines frames exchanged through the guest's linear memory.
 
@@ -1997,7 +1997,7 @@ type Response struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/plugin/tck
+### github.com/axisvela/praxo-core-go/v2/pkg/plugin/tck
 Any implementation or composition of the lifecycle, adapter registry, and plugin
 host can be run through these checks to prove protocol-level behavior without
 depending on product governance.
@@ -2036,7 +2036,7 @@ type HostMethods struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/policy
+### github.com/axisvela/praxo-core-go/v2/pkg/policy
 
 TYPES
 
@@ -2082,7 +2082,7 @@ type PathGrant struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/prompt
+### github.com/axisvela/praxo-core-go/v2/pkg/prompt
 
 TYPES
 
@@ -2105,7 +2105,7 @@ func New(id, source string) Template
 func (t Template) Format(vars map[string]string) (string, error)
 
 
-### github.com/axisvela/praxo-core/v2/pkg/retriever
+### github.com/axisvela/praxo-core-go/v2/pkg/retriever
 
 TYPES
 
@@ -2125,7 +2125,7 @@ type Retriever interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/sandbox
+### github.com/axisvela/praxo-core-go/v2/pkg/sandbox
 
 TYPES
 
@@ -2159,7 +2159,7 @@ type Spec struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/scheduler
+### github.com/axisvela/praxo-core-go/v2/pkg/scheduler
 
 
 TYPES
@@ -2198,7 +2198,7 @@ type Schedule struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/tool
+### github.com/axisvela/praxo-core-go/v2/pkg/tool
 
 VARIABLES
 
@@ -2268,7 +2268,7 @@ func NewGatewayTools(gw Gateway) []Tool
 func Wrap(t Tool, middlewares ...Middleware) Tool
 
 
-### github.com/axisvela/praxo-core/v2/pkg/tool/jsonschema
+### github.com/axisvela/praxo-core-go/v2/pkg/tool/jsonschema
 inputs and outputs. It is not a complete JSON Schema implementation.
 
 Supported keywords: type (object, array, string, number, integer, boolean),
@@ -2309,7 +2309,7 @@ type ValidationError struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/toolcall
+### github.com/axisvela/praxo-core-go/v2/pkg/toolcall
 
 FUNCTIONS
 
@@ -2334,7 +2334,7 @@ type ToolCall struct {
 func ParseToolCall(content string) *ToolCall
 
 
-### github.com/axisvela/praxo-core/v2/pkg/vfs
+### github.com/axisvela/praxo-core-go/v2/pkg/vfs
 types used by framework tools.
 
 VARIABLES
@@ -2382,7 +2382,7 @@ type Result struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/vfs/localfs
+### github.com/axisvela/praxo-core-go/v2/pkg/vfs/localfs
 directory. All paths are virtual and relative to the backend root.
 
 TYPES
@@ -2409,7 +2409,7 @@ func (b *Backend) Stat(_ context.Context, path string) (vfs.Entry, error)
 func (b *Backend) Write(_ context.Context, path string, data []byte) error
 
 
-### github.com/axisvela/praxo-core/v2/pkg/vfs/vfstools
+### github.com/axisvela/praxo-core-go/v2/pkg/vfs/vfstools
 
 FUNCTIONS
 

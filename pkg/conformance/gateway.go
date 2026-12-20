@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/axisvela/praxo-core/v2/pkg/tool"
+	"github.com/axisvela/praxo-core-go/v2/pkg/tool"
 )
 
 // CheckGateway verifies that every listed tool has a non-empty unique name.

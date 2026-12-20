@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/axisvela/praxo-core/v2/pkg/event"
+	"github.com/axisvela/praxo-core-go/v2/pkg/event"
 )
 
 func TestPIIRedactedSink(t *testing.T) {

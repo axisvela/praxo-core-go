@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"reflect"
 
-	agentmiddleware "github.com/axisvela/praxo-core/v2/pkg/agent/middleware"
-	agenttypes "github.com/axisvela/praxo-core/v2/pkg/agent/types"
-	"github.com/axisvela/praxo-core/v2/pkg/model"
+	agentmiddleware "github.com/axisvela/praxo-core-go/v2/pkg/agent/middleware"
+	agenttypes "github.com/axisvela/praxo-core-go/v2/pkg/agent/types"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
 )
 
 type modelFunc func(context.Context, model.Request) (model.Response, error)

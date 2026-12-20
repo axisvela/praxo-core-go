@@ -7,16 +7,34 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strings"
 	"testing"
 
-	"github.com/axisvela/praxo-core/v2/pkg/agent"
-	"github.com/axisvela/praxo-core/v2/pkg/model"
-	"github.com/axisvela/praxo-core/v2/pkg/policy"
-	"github.com/axisvela/praxo-core/v2/pkg/tool"
+	"github.com/axisvela/praxo-core-go/v2/pkg/agent"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/policy"
+	"github.com/axisvela/praxo-core-go/v2/pkg/tool"
 )
 
-const proposalDir = "../../spec/proposals/portable-config"
+var proposalDir = func() string {
+	_, file, _, ok := runtime.Caller(0)
+	if !ok {
+		panic("runtime.Caller failed")
+	}
+	dir := filepath.Dir(file)
+	for {
+		candidate := filepath.Join(dir, "spec", "proposals", "portable-config")
+		if info, err := os.Stat(candidate); err == nil && info.IsDir() {
+			return candidate
+		}
+		parent := filepath.Dir(dir)
+		if parent == dir {
+			panic("portable-config fixtures not found")
+		}
+		dir = parent
+	}
+}()
 
 type manifestCase struct {
 	File              string `json:"file"`

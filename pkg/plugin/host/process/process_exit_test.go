@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/axisvela/praxo-core/v2/pkg/plugin"
+	"github.com/axisvela/praxo-core-go/v2/pkg/plugin"
 )
 
 func TestDieAfterHealth(t *testing.T) {

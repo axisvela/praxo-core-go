@@ -4,7 +4,7 @@
 optional module; the core framework does not depend on the OpenTelemetry SDK.
 
 ```bash
-go get github.com/axisvela/praxo-core/adapters/otel@v0.2.0
+go get github.com/axisvela/praxo-core-go/adapters/otel@v0.2.0
 ```
 
 ```go

@@ -13,6 +13,28 @@ import (
 	"testing"
 )
 
+func fixturePath(name string) string {
+	_, file, _, ok := runtime.Caller(0)
+	if !ok {
+		panic("runtime.Caller failed")
+	}
+	dir := filepath.Dir(file)
+	for {
+		candidate := filepath.Join(dir, "spec", "proposals", "portable-config")
+		if info, err := os.Stat(candidate); err == nil && info.IsDir() {
+			if name == "" {
+				return candidate
+			}
+			return filepath.Join(candidate, filepath.FromSlash(name))
+		}
+		parent := filepath.Dir(dir)
+		if parent == dir {
+			panic("portable-config fixtures not found")
+		}
+		dir = parent
+	}
+}
+
 func writeConfig(t *testing.T, body string) string {
 	t.Helper()
 	path := filepath.Join(t.TempDir(), "config.json")
@@ -24,7 +46,7 @@ func writeConfig(t *testing.T, body string) string {
 
 func example(t *testing.T) string {
 	t.Helper()
-	data, err := os.ReadFile("../../../spec/proposals/portable-config/example.catalog-read.json")
+	data, err := os.ReadFile(fixturePath("example.catalog-read.json"))
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -33,7 +55,7 @@ func example(t *testing.T) string {
 
 func configMap(t *testing.T, name string) map[string]any {
 	t.Helper()
-	data, err := os.ReadFile(filepath.Join("../../../spec/proposals/portable-config", filepath.FromSlash(name)))
+	data, err := os.ReadFile(fixturePath(name))
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -184,7 +206,7 @@ func openAIServer(calls *atomic.Int32, authorization *atomic.Value) *httptest.Se
 func TestLauncherBinaryIsSelfContained(t *testing.T) {
 	binary := buildLauncherBinary(t)
 	dir := t.TempDir()
-	data, err := os.ReadFile("../../../spec/proposals/portable-config/example.catalog-read.json")
+	data, err := os.ReadFile(fixturePath("example.catalog-read.json"))
 	if err != nil {
 		t.Fatal(err)
 	}

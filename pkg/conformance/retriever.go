@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/axisvela/praxo-core/v2/pkg/retriever"
+	"github.com/axisvela/praxo-core-go/v2/pkg/retriever"
 )
 
 // RetrieverCase is one retrieval expectation.

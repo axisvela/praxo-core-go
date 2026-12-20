@@ -4,9 +4,9 @@ import (
 	"context"
 	"testing"
 
-	"github.com/axisvela/praxo-core/adapters/workspace/contract"
-	"github.com/axisvela/praxo-core/adapters/workspace/fake"
-	"github.com/axisvela/praxo-core/v2/pkg/vfs"
+	"github.com/axisvela/praxo-core-go/adapters/workspace/contract"
+	"github.com/axisvela/praxo-core-go/adapters/workspace/fake"
+	"github.com/axisvela/praxo-core-go/v2/pkg/vfs"
 )
 
 func TestSandboxProfileWithWorkspaceSession(t *testing.T) {

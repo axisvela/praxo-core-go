@@ -11,10 +11,10 @@ import (
 
 func TestParityInventory(t *testing.T) {
 	root := repoRoot(t)
-	version := strings.TrimSpace(string(readFile(t, filepath.Join(root, "VERSION"))))
-	api := string(readFile(t, filepath.Join(root, "api", version+".txt")))
+	version := strings.TrimSpace(string(readFile(t, filepath.Join(moduleRoot(t), "VERSION"))))
+	api := string(readFile(t, filepath.Join(moduleRoot(t), "api", version+".txt")))
 
-	const prefix = "### github.com/axisvela/praxo-core/v2/"
+	const prefix = "### github.com/axisvela/praxo-core-go/v2/"
 	packages := map[string]bool{}
 	for _, line := range strings.Split(api, "\n") {
 		line = strings.TrimSpace(line)
@@ -70,8 +70,8 @@ func TestParityInventory(t *testing.T) {
 
 func TestParitySymbols(t *testing.T) {
 	root := repoRoot(t)
-	version := strings.TrimSpace(string(readFile(t, filepath.Join(root, "VERSION"))))
-	api := string(readFile(t, filepath.Join(root, "api", version+".txt")))
+	version := strings.TrimSpace(string(readFile(t, filepath.Join(moduleRoot(t), "VERSION"))))
+	api := string(readFile(t, filepath.Join(moduleRoot(t), "api", version+".txt")))
 	sections := parseAPISections(api)
 
 	md := string(readFile(t, filepath.Join(root, vectorDir, "parity.md")))
@@ -123,7 +123,7 @@ func TestParitySymbols(t *testing.T) {
 }
 
 func parseAPISections(api string) map[string]string {
-	const prefix = "### github.com/axisvela/praxo-core/v2/"
+	const prefix = "### github.com/axisvela/praxo-core-go/v2/"
 	out := map[string]string{}
 	pkg := ""
 	var b strings.Builder
@@ -190,8 +190,8 @@ func parseParityRows(t *testing.T, md string) []parityRow {
 
 func TestSplitParity(t *testing.T) {
 	root := repoRoot(t)
-	version := strings.TrimSpace(string(readFile(t, filepath.Join(root, "VERSION"))))
-	api := string(readFile(t, filepath.Join(root, "api", version+".txt")))
+	version := strings.TrimSpace(string(readFile(t, filepath.Join(moduleRoot(t), "VERSION"))))
+	api := string(readFile(t, filepath.Join(moduleRoot(t), "api", version+".txt")))
 	symbols := parseAPISymbols(api)
 	inventories, problems := discoverSplitParity(root)
 	for _, problem := range problems {
@@ -377,7 +377,7 @@ func validateSplitParity(text, specVersion string, symbols map[string]map[string
 }
 
 func splitGoSymbol(symbol string, symbols map[string]map[string]bool) (string, string, bool) {
-	symbol = strings.TrimPrefix(symbol, "github.com/axisvela/praxo-core/v2/")
+	symbol = strings.TrimPrefix(symbol, "github.com/axisvela/praxo-core-go/v2/")
 	if !strings.HasPrefix(symbol, "pkg/") {
 		symbol = "pkg/" + symbol
 	}

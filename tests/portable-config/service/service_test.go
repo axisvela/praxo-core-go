@@ -12,15 +12,16 @@ import (
 	"net/http/httptest"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strings"
 	"sync/atomic"
 	"testing"
 	"time"
 
-	"github.com/axisvela/praxo-core/v2/internal/portableconfig"
-	"github.com/axisvela/praxo-core/v2/pkg/model"
-	"github.com/axisvela/praxo-core/v2/pkg/policy"
-	"github.com/axisvela/praxo-core/v2/pkg/tool"
+	"github.com/axisvela/praxo-core-go/v2/internal/portableconfig"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/policy"
+	"github.com/axisvela/praxo-core-go/v2/pkg/tool"
 )
 
 type scriptModel struct {
@@ -74,9 +75,28 @@ func (b testBinder) SupportsCapability(string) bool                 { return tru
 func (b testBinder) SupportsExtension(string) bool                  { return false }
 func (b testBinder) Extension(string, json.RawMessage) (any, error) { return nil, nil }
 
+func fixturePath(name string) string {
+	_, file, _, ok := runtime.Caller(0)
+	if !ok {
+		panic("runtime.Caller failed")
+	}
+	dir := filepath.Dir(file)
+	for {
+		candidate := filepath.Join(dir, "spec", "proposals", "portable-config")
+		if info, err := os.Stat(candidate); err == nil && info.IsDir() {
+			return filepath.Join(candidate, filepath.FromSlash(name))
+		}
+		parent := filepath.Dir(dir)
+		if parent == dir {
+			panic("portable-config fixtures not found")
+		}
+		dir = parent
+	}
+}
+
 func exampleConfig(t *testing.T) []byte {
 	t.Helper()
-	data, err := os.ReadFile(filepath.Join("..", "..", "..", "spec", "proposals", "portable-config", "example.catalog-read.json"))
+	data, err := os.ReadFile(fixturePath("example.catalog-read.json"))
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -122,8 +142,7 @@ func (b *lifecycleBinder) Cleanup(any) error {
 
 func extensionConfig(t *testing.T) []byte {
 	t.Helper()
-	data, err := os.ReadFile(filepath.Join(
-		"..", "..", "..", "spec", "proposals", "portable-config", "valid", "with-extensions.json"))
+	data, err := os.ReadFile(fixturePath("valid/with-extensions.json"))
 	if err != nil {
 		t.Fatal(err)
 	}

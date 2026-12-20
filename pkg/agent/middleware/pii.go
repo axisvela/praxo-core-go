@@ -6,8 +6,8 @@ import (
 	"encoding/json"
 	"regexp"
 
-	"github.com/axisvela/praxo-core/v2/pkg/agent/types"
-	"github.com/axisvela/praxo-core/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/agent/types"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
 )
 
 // PIIRule is one named redaction rule.

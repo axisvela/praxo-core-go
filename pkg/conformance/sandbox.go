@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/axisvela/praxo-core/v2/pkg/sandbox"
+	"github.com/axisvela/praxo-core-go/v2/pkg/sandbox"
 )
 
 // SandboxCase is one sandbox execution expectation. Commands are environment

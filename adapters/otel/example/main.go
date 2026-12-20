@@ -6,10 +6,10 @@ import (
 	"log"
 	"sort"
 
-	otelsink "github.com/axisvela/praxo-core/adapters/otel"
-	"github.com/axisvela/praxo-core/v2/pkg/agent"
-	"github.com/axisvela/praxo-core/v2/pkg/model"
-	"github.com/axisvela/praxo-core/v2/pkg/tool"
+	otelsink "github.com/axisvela/praxo-core-go/adapters/otel"
+	"github.com/axisvela/praxo-core-go/v2/pkg/agent"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/tool"
 	sdktrace "go.opentelemetry.io/otel/sdk/trace"
 	"go.opentelemetry.io/otel/sdk/trace/tracetest"
 )

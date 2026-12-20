@@ -4,7 +4,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/axisvela/praxo-core/v2/pkg/tool"
+	"github.com/axisvela/praxo-core-go/v2/pkg/tool"
 )
 
 // ToolScopeMode selects how a governed agent decides which tools are visible.

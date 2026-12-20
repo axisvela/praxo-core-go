@@ -6,9 +6,9 @@ import (
 	"regexp"
 	"sync"
 
-	"github.com/axisvela/praxo-core/v2/pkg/model"
-	"github.com/axisvela/praxo-core/v2/pkg/policy"
-	"github.com/axisvela/praxo-core/v2/pkg/tool"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/policy"
+	"github.com/axisvela/praxo-core-go/v2/pkg/tool"
 )
 
 var bindingIDPattern = regexp.MustCompile(`^(model|tool|policy)\.[a-z0-9][a-z0-9.-]*\.v[0-9]+$`)

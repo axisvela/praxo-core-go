@@ -11,7 +11,7 @@ import (
 	"time"
 
 	"github.com/axisvela/kelivela-open/sdk/go"
-	"github.com/axisvela/praxo-core/adapters/workspace/contract"
+	"github.com/axisvela/praxo-core-go/adapters/workspace/contract"
 )
 
 type Config struct {

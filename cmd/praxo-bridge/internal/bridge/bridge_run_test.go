@@ -7,8 +7,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/axisvela/praxo-core/v2/pkg/agent"
-	"github.com/axisvela/praxo-core/v2/pkg/event"
+	"github.com/axisvela/praxo-core-go/v2/pkg/agent"
+	"github.com/axisvela/praxo-core-go/v2/pkg/event"
 )
 
 func openAIServer(t *testing.T) *httptest.Server {

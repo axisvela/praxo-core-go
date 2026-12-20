@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/axisvela/praxo-core/adapters/workspace/conformance"
-	"github.com/axisvela/praxo-core/adapters/workspace/fake"
+	"github.com/axisvela/praxo-core-go/adapters/workspace/conformance"
+	"github.com/axisvela/praxo-core-go/adapters/workspace/fake"
 )
 
 func TestCheckFakeProvider(t *testing.T) {

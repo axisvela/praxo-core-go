@@ -11,14 +11,14 @@ import (
 	"sort"
 	"time"
 
-	agentstream "github.com/axisvela/praxo-core/v2/pkg/agent/stream"
-	"github.com/axisvela/praxo-core/v2/pkg/checkpoint"
-	"github.com/axisvela/praxo-core/v2/pkg/event"
-	"github.com/axisvela/praxo-core/v2/pkg/memory"
-	"github.com/axisvela/praxo-core/v2/pkg/plugin"
-	"github.com/axisvela/praxo-core/v2/pkg/policy"
-	"github.com/axisvela/praxo-core/v2/pkg/tool/jsonschema"
-	"github.com/axisvela/praxo-core/v2/pkg/toolcall"
+	agentstream "github.com/axisvela/praxo-core-go/v2/pkg/agent/stream"
+	"github.com/axisvela/praxo-core-go/v2/pkg/checkpoint"
+	"github.com/axisvela/praxo-core-go/v2/pkg/event"
+	"github.com/axisvela/praxo-core-go/v2/pkg/memory"
+	"github.com/axisvela/praxo-core-go/v2/pkg/plugin"
+	"github.com/axisvela/praxo-core-go/v2/pkg/policy"
+	"github.com/axisvela/praxo-core-go/v2/pkg/tool/jsonschema"
+	"github.com/axisvela/praxo-core-go/v2/pkg/toolcall"
 )
 
 func runVector(group string, v vectorCase) error {

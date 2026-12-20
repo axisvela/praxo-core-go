@@ -8,12 +8,12 @@ import (
 	"os"
 	"strconv"
 
-	"github.com/axisvela/praxo-core/v2/adapters/openaicompat"
-	"github.com/axisvela/praxo-core/v2/pkg/agent"
-	"github.com/axisvela/praxo-core/v2/pkg/event"
-	"github.com/axisvela/praxo-core/v2/pkg/plugin"
-	"github.com/axisvela/praxo-core/v2/pkg/tool/jsonschema"
-	"github.com/axisvela/praxo-core/v2/pkg/toolcall"
+	"github.com/axisvela/praxo-core-go/v2/adapters/openaicompat"
+	"github.com/axisvela/praxo-core-go/v2/pkg/agent"
+	"github.com/axisvela/praxo-core-go/v2/pkg/event"
+	"github.com/axisvela/praxo-core-go/v2/pkg/plugin"
+	"github.com/axisvela/praxo-core-go/v2/pkg/tool/jsonschema"
+	"github.com/axisvela/praxo-core-go/v2/pkg/toolcall"
 )
 
 const (

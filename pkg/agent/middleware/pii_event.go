@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/axisvela/praxo-core/v2/pkg/event"
+	"github.com/axisvela/praxo-core-go/v2/pkg/event"
 )
 
 // PIIFieldPolicy controls one structured content-block field.

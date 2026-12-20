@@ -9,7 +9,7 @@ import (
 	"encoding/json"
 	"time"
 
-	"github.com/axisvela/praxo-core/v2/pkg/plugin"
+	"github.com/axisvela/praxo-core-go/v2/pkg/plugin"
 )
 
 // Invoker is the narrow host invoke surface the bridges use.

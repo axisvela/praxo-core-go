@@ -11,7 +11,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/axisvela/praxo-core/v2/pkg/plugin"
+	"github.com/axisvela/praxo-core-go/v2/pkg/plugin"
 )
 
 // CheckLifecycle asserts the canonical FETCHED->VALIDATED walk succeeds from a

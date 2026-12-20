@@ -5,9 +5,9 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/axisvela/praxo-core/v2/pkg/agent/internal/runid"
-	"github.com/axisvela/praxo-core/v2/pkg/agent/types"
-	"github.com/axisvela/praxo-core/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/agent/internal/runid"
+	"github.com/axisvela/praxo-core-go/v2/pkg/agent/types"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
 )
 
 type fakeSelector struct {

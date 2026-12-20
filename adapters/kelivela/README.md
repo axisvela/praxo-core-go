@@ -19,7 +19,7 @@ provider compatibility and isolation strength remain unverified.
 
 ```go
 import (
-	"github.com/axisvela/praxo-core/adapters/kelivela"
+	"github.com/axisvela/praxo-core-go/adapters/kelivela"
 	kelivelasdk "github.com/axisvela/kelivela-open/sdk/go"
 )
 

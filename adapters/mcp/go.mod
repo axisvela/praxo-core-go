@@ -1,9 +1,9 @@
-module github.com/axisvela/praxo-core/adapters/mcp
+module github.com/axisvela/praxo-core-go/adapters/mcp
 
 go 1.25.0
 
 require (
-	github.com/axisvela/praxo-core/v2 v2.16.0
+	github.com/axisvela/praxo-core-go/v2 v2.16.0
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 )
 
@@ -18,4 +18,4 @@ require (
 	golang.org/x/time v0.15.0 // indirect
 )
 
-replace github.com/axisvela/praxo-core/v2 => ../..
+replace github.com/axisvela/praxo-core-go/v2 => ../..

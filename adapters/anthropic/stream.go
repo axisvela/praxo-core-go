@@ -10,7 +10,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/axisvela/praxo-core/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
 )
 
 // GenerateStream streams text deltas and returns the complete response.

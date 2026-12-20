@@ -7,7 +7,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/axisvela/praxo-core/v2/cmd/praxo-bridge/internal/bridge"
+	"github.com/axisvela/praxo-core-go/v2/cmd/praxo-bridge/internal/bridge"
 )
 
 const maxInputBytes = 16 << 20

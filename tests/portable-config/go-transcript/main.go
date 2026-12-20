@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/axisvela/praxo-core/v2/tests/portable-config/scenario"
+	"github.com/axisvela/praxo-core-go/v2/tests/portable-config/scenario"
 )
 
 func main() {

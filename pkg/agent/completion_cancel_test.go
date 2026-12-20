@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/axisvela/praxo-core/v2/pkg/event"
-	"github.com/axisvela/praxo-core/v2/pkg/memory"
-	"github.com/axisvela/praxo-core/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/event"
+	"github.com/axisvela/praxo-core-go/v2/pkg/memory"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
 )
 
 func waitCancelStart(t *testing.T, started <-chan struct{}) {

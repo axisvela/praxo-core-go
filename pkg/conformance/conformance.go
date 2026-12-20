@@ -9,8 +9,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/axisvela/praxo-core/v2/pkg/memory"
-	"github.com/axisvela/praxo-core/v2/pkg/vfs"
+	"github.com/axisvela/praxo-core-go/v2/pkg/memory"
+	"github.com/axisvela/praxo-core-go/v2/pkg/vfs"
 )
 
 var sequence atomic.Uint64

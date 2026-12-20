@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/axisvela/praxo-core/v2/pkg/event"
+	"github.com/axisvela/praxo-core-go/v2/pkg/event"
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/trace"
 )

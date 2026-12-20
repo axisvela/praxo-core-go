@@ -5,8 +5,11 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "language/python"))
+here = Path(__file__).resolve().parent
+ROOT = here
+while ROOT != ROOT.parent and not (ROOT / "spec" / "proposals" / "portable-config").is_dir():
+    ROOT = ROOT.parent
+sys.path.insert(0, str(ROOT / "language" / "python"))
 
 from praxo.agent import Agent, AgentOptions, Session, ToolScope, ToolScopeMode
 from praxo.model import Message, Response, ToolCall

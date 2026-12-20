@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/axisvela/praxo-core/v2/pkg/policy"
+	"github.com/axisvela/praxo-core-go/v2/pkg/policy"
 )
 
 // PolicyCase is one authorization expectation.

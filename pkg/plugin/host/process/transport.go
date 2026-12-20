@@ -9,7 +9,7 @@ import (
 	"io"
 	"os/exec"
 
-	"github.com/axisvela/praxo-core/v2/pkg/plugin"
+	"github.com/axisvela/praxo-core-go/v2/pkg/plugin"
 )
 
 func (h *Host) writeLoop(stdin io.WriteCloser) {

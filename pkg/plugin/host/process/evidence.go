@@ -4,7 +4,7 @@ import (
 	"context"
 	"log"
 
-	"github.com/axisvela/praxo-core/v2/pkg/plugin"
+	"github.com/axisvela/praxo-core-go/v2/pkg/plugin"
 )
 
 // record stamps the host identity onto ev and writes it to the sink. A rejected

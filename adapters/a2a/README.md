@@ -4,7 +4,7 @@
 official A2A Go SDK and requires Go 1.26 or newer.
 
 ```bash
-go get github.com/axisvela/praxo-core/adapters/a2a@v0.1.0
+go get github.com/axisvela/praxo-core-go/adapters/a2a@v0.1.0
 ```
 
 ```go
@@ -13,7 +13,7 @@ import (
 
     "github.com/a2aproject/a2a-go/v2/a2a"
     "github.com/a2aproject/a2a-go/v2/a2asrv"
-    a2aadapter "github.com/axisvela/praxo-core/adapters/a2a"
+    a2aadapter "github.com/axisvela/praxo-core-go/adapters/a2a"
 )
 
 executor := a2aadapter.Executor{Agent: ag}

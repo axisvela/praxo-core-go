@@ -186,3 +186,17 @@ func readFile(t *testing.T, path string) []byte {
 	}
 	return b
 }
+
+func moduleRoot(t *testing.T) string {
+	t.Helper()
+	root := repoRoot(t)
+	if _, err := os.Stat(filepath.Join(root, "VERSION")); err == nil {
+		return root
+	}
+	module := filepath.Join(root, "language", "go")
+	if _, err := os.Stat(filepath.Join(module, "VERSION")); err == nil {
+		return module
+	}
+	t.Fatalf("Go module root not found from %s", root)
+	return root
+}

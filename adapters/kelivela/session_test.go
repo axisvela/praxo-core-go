@@ -12,8 +12,8 @@ import (
 	"time"
 
 	"github.com/axisvela/kelivela-open/sdk/go"
-	"github.com/axisvela/praxo-core/v2/pkg/sandbox"
-	"github.com/axisvela/praxo-core/v2/pkg/vfs"
+	"github.com/axisvela/praxo-core-go/v2/pkg/sandbox"
+	"github.com/axisvela/praxo-core-go/v2/pkg/vfs"
 )
 
 func writeJSON(w http.ResponseWriter, value any) {

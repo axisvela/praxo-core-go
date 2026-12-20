@@ -1,4 +1,4 @@
-module github.com/axisvela/praxo-core/v2
+module github.com/axisvela/praxo-core-go/v2
 
 go 1.25.0
 

@@ -6,8 +6,8 @@ import (
 	"reflect"
 	"slices"
 
-	"github.com/axisvela/praxo-core/v2/pkg/model"
-	"github.com/axisvela/praxo-core/v2/pkg/tool"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/tool"
 )
 
 func (a *Agent) snapshot() (*Agent, error) {

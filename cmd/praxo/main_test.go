@@ -2,12 +2,29 @@ package main
 
 import (
 	"bytes"
+	"os"
 	"path/filepath"
+	"runtime"
 	"testing"
 )
 
 func fixture(name string) string {
-	return filepath.Join("..", "..", "spec", "proposals", "portable-config", filepath.FromSlash(name))
+	_, file, _, ok := runtime.Caller(0)
+	if !ok {
+		panic("runtime.Caller failed")
+	}
+	dir := filepath.Dir(file)
+	for {
+		candidate := filepath.Join(dir, "spec", "proposals", "portable-config")
+		if info, err := os.Stat(candidate); err == nil && info.IsDir() {
+			return filepath.Join(candidate, filepath.FromSlash(name))
+		}
+		parent := filepath.Dir(dir)
+		if parent == dir {
+			panic("portable-config fixtures not found")
+		}
+		dir = parent
+	}
 }
 
 func runCLI(t *testing.T, args ...string) (int, string) {

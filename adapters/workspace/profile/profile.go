@@ -5,11 +5,11 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/axisvela/praxo-core/adapters/workspace/contract"
-	"github.com/axisvela/praxo-core/v2/pkg/sandbox"
-	"github.com/axisvela/praxo-core/v2/pkg/tool"
-	"github.com/axisvela/praxo-core/v2/pkg/vfs"
-	"github.com/axisvela/praxo-core/v2/pkg/vfs/vfstools"
+	"github.com/axisvela/praxo-core-go/adapters/workspace/contract"
+	"github.com/axisvela/praxo-core-go/v2/pkg/sandbox"
+	"github.com/axisvela/praxo-core-go/v2/pkg/tool"
+	"github.com/axisvela/praxo-core-go/v2/pkg/vfs"
+	"github.com/axisvela/praxo-core-go/v2/pkg/vfs/vfstools"
 )
 
 type Kind string

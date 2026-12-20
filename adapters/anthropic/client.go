@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/axisvela/praxo-core/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
 )
 
 const (

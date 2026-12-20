@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/axisvela/praxo-core/v2/pkg/plugin"
+	"github.com/axisvela/praxo-core-go/v2/pkg/plugin"
 )
 
 // Invoke sends one typed request and awaits the response, bounded by the

@@ -12,12 +12,12 @@ import (
 	"time"
 
 	kelivelasdk "github.com/axisvela/kelivela-open/sdk/go"
-	"github.com/axisvela/praxo-core/adapters/kelivela"
-	"github.com/axisvela/praxo-core/adapters/workspace/profile"
-	"github.com/axisvela/praxo-core/v2/pkg/agent"
-	"github.com/axisvela/praxo-core/v2/pkg/model"
-	"github.com/axisvela/praxo-core/v2/pkg/policy"
-	"github.com/axisvela/praxo-core/v2/pkg/tool"
+	"github.com/axisvela/praxo-core-go/adapters/kelivela"
+	"github.com/axisvela/praxo-core-go/adapters/workspace/profile"
+	"github.com/axisvela/praxo-core-go/v2/pkg/agent"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/policy"
+	"github.com/axisvela/praxo-core-go/v2/pkg/tool"
 )
 
 type fixtureModel struct{}

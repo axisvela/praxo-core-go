@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"reflect"
 
-	agentcontext "github.com/axisvela/praxo-core/v2/pkg/agent/context"
-	"github.com/axisvela/praxo-core/v2/pkg/model"
+	agentcontext "github.com/axisvela/praxo-core-go/v2/pkg/agent/context"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
 )
 
 func runContext(v vectorCase) error {

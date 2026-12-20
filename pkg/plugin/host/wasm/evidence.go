@@ -4,7 +4,7 @@ import (
 	"context"
 	"log"
 
-	"github.com/axisvela/praxo-core/v2/pkg/plugin"
+	"github.com/axisvela/praxo-core-go/v2/pkg/plugin"
 )
 
 // terminate records terminal state exactly once and emits containment evidence.

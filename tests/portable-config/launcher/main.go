@@ -11,11 +11,11 @@ import (
 	"sort"
 	"time"
 
-	"github.com/axisvela/praxo-core/v2/adapters/openaicompat"
-	"github.com/axisvela/praxo-core/v2/internal/portableconfig"
-	"github.com/axisvela/praxo-core/v2/pkg/agent"
-	"github.com/axisvela/praxo-core/v2/pkg/model"
-	"github.com/axisvela/praxo-core/v2/pkg/policy"
+	"github.com/axisvela/praxo-core-go/v2/adapters/openaicompat"
+	"github.com/axisvela/praxo-core-go/v2/internal/portableconfig"
+	"github.com/axisvela/praxo-core-go/v2/pkg/agent"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/policy"
 )
 
 var implementationContracts = map[string]string{

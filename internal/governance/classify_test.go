@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/axisvela/praxo-core/v2/pkg/agent"
+	"github.com/axisvela/praxo-core-go/v2/pkg/agent"
 )
 
 func TestClassifyKnownSentinels(t *testing.T) {

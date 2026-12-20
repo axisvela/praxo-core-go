@@ -5,9 +5,9 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/axisvela/praxo-core/adapters/workspace/conformance"
-	"github.com/axisvela/praxo-core/adapters/workspace/contract"
-	"github.com/axisvela/praxo-core/adapters/workspace/fake"
+	"github.com/axisvela/praxo-core-go/adapters/workspace/conformance"
+	"github.com/axisvela/praxo-core-go/adapters/workspace/contract"
+	"github.com/axisvela/praxo-core-go/adapters/workspace/fake"
 )
 
 func TestConformanceAndOptionalCapabilities(t *testing.T) {

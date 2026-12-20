@@ -1,4 +1,4 @@
-### github.com/axisvela/praxo-core/v2/pkg/agent
+### github.com/axisvela/praxo-core-go/v2/pkg/agent
 CONSTANTS
 
 const (
@@ -313,7 +313,7 @@ type ToolResult = agenttypes.ToolResult
 type ToolSelector = agentmiddleware.ToolSelector
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/context
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/context
 CONSTANTS
 
 const MaxAgentsMDBytes = 64 << 10
@@ -361,7 +361,7 @@ type Offloader interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/delegation
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/delegation
 VARIABLES
 
 var ErrSubagentUpdateUnsupported = errors.New("agent: subagent update unsupported")
@@ -442,7 +442,7 @@ type SubagentTask struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/evaluation
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/evaluation
 VARIABLES
 
 var ErrRubricFailed = errors.New("agent: rubric failed")
@@ -480,7 +480,7 @@ type Rubric struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/hitl
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/hitl
 VARIABLES
 
 var ErrInterruptDecisionInvalid = errors.New("agent: invalid interrupt decision")
@@ -512,7 +512,7 @@ type InterruptDecision struct {
 type InterruptHandler func(ctx context.Context, interrupt Interrupt) (InterruptDecision, error)
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/middleware
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/middleware
 VARIABLES
 
 var ErrModelCallLimit = errors.New("agent: model call limit exceeded")
@@ -638,7 +638,7 @@ type ToolSelector interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/stream
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/stream
 TYPES
 
 type StreamKind string
@@ -661,7 +661,7 @@ type StreamPart struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/agent/types
+### github.com/axisvela/praxo-core-go/v2/pkg/agent/types
 TYPES
 
 type Hooks struct {
@@ -749,7 +749,7 @@ type ToolResult struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/checkpoint
+### github.com/axisvela/praxo-core-go/v2/pkg/checkpoint
 VARIABLES
 
 var ErrTypeNotAllowed = errors.New("checkpoint: payload type not allowed")
@@ -833,7 +833,7 @@ type Store interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/conformance
+### github.com/axisvela/praxo-core-go/v2/pkg/conformance
 FUNCTIONS
 
 func CheckEventSink(ctx context.Context, sink event.Sink) error
@@ -926,7 +926,7 @@ type ToolCase struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/event
+### github.com/axisvela/praxo-core-go/v2/pkg/event
 TYPES
 
 type Event struct {
@@ -969,7 +969,7 @@ type Sink interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/flow
+### github.com/axisvela/praxo-core-go/v2/pkg/flow
 TYPES
 
 type Chain[A, B, C any] struct {
@@ -994,7 +994,7 @@ type Runnable[I, O any] interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/formatter
+### github.com/axisvela/praxo-core-go/v2/pkg/formatter
 FUNCTIONS
 
 func Format(filePath string) (string, error)
@@ -1026,7 +1026,7 @@ func NewWatch(dir string) *WatchFormat
 func (w *WatchFormat) FormatAll() ([]string, error)
 
 
-### github.com/axisvela/praxo-core/v2/pkg/httpclient
+### github.com/axisvela/praxo-core-go/v2/pkg/httpclient
 CONSTANTS
 
 const DefaultMaxBodyBytes int64 = 32 << 20
@@ -1080,7 +1080,7 @@ type Response struct {
 func (r *Response) DecodeJSON(out any) error
 
 
-### github.com/axisvela/praxo-core/v2/pkg/memory
+### github.com/axisvela/praxo-core-go/v2/pkg/memory
 TYPES
 
 type Backend interface {
@@ -1138,7 +1138,7 @@ type Store interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/model
+### github.com/axisvela/praxo-core-go/v2/pkg/model
 CONSTANTS
 
 const (
@@ -1292,7 +1292,7 @@ type Usage struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/plugin
+### github.com/axisvela/praxo-core-go/v2/pkg/plugin
 VARIABLES
 
 var (
@@ -1663,7 +1663,7 @@ const (
 	TrustUnsigned TrustProfile = "unsigned"
 )
 
-### github.com/axisvela/praxo-core/v2/pkg/plugin/bridge
+### github.com/axisvela/praxo-core-go/v2/pkg/plugin/bridge
 FUNCTIONS
 
 func Adapter(inv Invoker, contract plugin.Contract, opts ...Option) plugin.Adapter
@@ -1749,7 +1749,7 @@ func (t *Tool) Invoke(ctx context.Context, args map[string]any) (any, error)
 func (t *Tool) Name() string
 
 
-### github.com/axisvela/praxo-core/v2/pkg/plugin/host/process
+### github.com/axisvela/praxo-core-go/v2/pkg/plugin/host/process
 CONSTANTS
 
 const (
@@ -1843,7 +1843,7 @@ type Response struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/plugin/host/wasm
+### github.com/axisvela/praxo-core-go/v2/pkg/plugin/host/wasm
 CONSTANTS
 
 const (
@@ -1921,7 +1921,7 @@ type Response struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/plugin/tck
+### github.com/axisvela/praxo-core-go/v2/pkg/plugin/tck
 FUNCTIONS
 
 func CheckHost(factory HostFactory) error
@@ -1956,7 +1956,7 @@ type HostMethods struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/policy
+### github.com/axisvela/praxo-core-go/v2/pkg/policy
 TYPES
 
 type Action struct {
@@ -2001,7 +2001,7 @@ type PathGrant struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/prompt
+### github.com/axisvela/praxo-core-go/v2/pkg/prompt
 TYPES
 
 type ChatTemplate struct {
@@ -2023,7 +2023,7 @@ func New(id, source string) Template
 func (t Template) Format(vars map[string]string) (string, error)
 
 
-### github.com/axisvela/praxo-core/v2/pkg/retriever
+### github.com/axisvela/praxo-core-go/v2/pkg/retriever
 TYPES
 
 type Document struct {
@@ -2042,7 +2042,7 @@ type Retriever interface {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/sandbox
+### github.com/axisvela/praxo-core-go/v2/pkg/sandbox
 TYPES
 
 type FuncSandbox func(context.Context, Spec, []string) (Result, error)
@@ -2075,7 +2075,7 @@ type Spec struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/scheduler
+### github.com/axisvela/praxo-core-go/v2/pkg/scheduler
 TYPES
 
 type DispatchFunc func(schedule *Schedule)
@@ -2112,7 +2112,7 @@ type Schedule struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/tool
+### github.com/axisvela/praxo-core-go/v2/pkg/tool
 VARIABLES
 
 var ErrNotFound = errors.New("tool not found")
@@ -2181,7 +2181,7 @@ func NewGatewayTools(gw Gateway) []Tool
 func Wrap(t Tool, middlewares ...Middleware) Tool
 
 
-### github.com/axisvela/praxo-core/v2/pkg/tool/jsonschema
+### github.com/axisvela/praxo-core-go/v2/pkg/tool/jsonschema
 TYPES
 
 type Schema struct {
@@ -2210,7 +2210,7 @@ type ValidationError struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/toolcall
+### github.com/axisvela/praxo-core-go/v2/pkg/toolcall
 FUNCTIONS
 
 func ParseInputJSON(raw string) (map[string]any, bool)
@@ -2234,7 +2234,7 @@ type ToolCall struct {
 func ParseToolCall(content string) *ToolCall
 
 
-### github.com/axisvela/praxo-core/v2/pkg/vfs
+### github.com/axisvela/praxo-core-go/v2/pkg/vfs
 VARIABLES
 
 var ErrNotFound = errors.New("vfs: not found")
@@ -2280,7 +2280,7 @@ type Result struct {
 }
 
 
-### github.com/axisvela/praxo-core/v2/pkg/vfs/localfs
+### github.com/axisvela/praxo-core-go/v2/pkg/vfs/localfs
 TYPES
 
 type Backend struct {
@@ -2305,7 +2305,7 @@ func (b *Backend) Stat(_ context.Context, path string) (vfs.Entry, error)
 func (b *Backend) Write(_ context.Context, path string, data []byte) error
 
 
-### github.com/axisvela/praxo-core/v2/pkg/vfs/vfstools
+### github.com/axisvela/praxo-core-go/v2/pkg/vfs/vfstools
 FUNCTIONS
 
 func Tools(b vfs.Backend) []tool.Tool

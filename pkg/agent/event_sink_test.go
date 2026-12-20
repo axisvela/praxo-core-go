@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/axisvela/praxo-core/v2/pkg/event"
-	"github.com/axisvela/praxo-core/v2/pkg/model"
-	"github.com/axisvela/praxo-core/v2/pkg/tool"
+	"github.com/axisvela/praxo-core-go/v2/pkg/event"
+	"github.com/axisvela/praxo-core-go/v2/pkg/model"
+	"github.com/axisvela/praxo-core-go/v2/pkg/tool"
 )
 
 func TestEventSinkFailureBeforeToolPreventsInvocation(t *testing.T) {

@@ -16,8 +16,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/axisvela/praxo-core/v2/internal/portableconfig"
-	"github.com/axisvela/praxo-core/v2/pkg/agent"
+	"github.com/axisvela/praxo-core-go/v2/internal/portableconfig"
+	"github.com/axisvela/praxo-core-go/v2/pkg/agent"
 )
 
 const (
