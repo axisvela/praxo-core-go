@@ -11,12 +11,12 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 包名 | `github.com/axisvela/praxo-core-go/v2` |
 | 注册表 | [Go module proxy / pkg.go.dev](https://pkg.go.dev/github.com/axisvela/praxo-core-go/v2) |
 | 安装 | `go get github.com/axisvela/praxo-core-go/v2` |
-| 当前源码版本 | `v2.26.0` |
+| 当前源码版本 | `v2.27.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published v2.26.0; source tag go/v2.26.0; portable configuration |
-| 规范源码标签 | [`go/v2.26.0`](https://github.com/axisvela/praxo-core/tree/go/v2.26.0) |
+| 发布状态 | published v2.26.0; source tag go/v2.27.0 staged; portable configuration |
+| 规范源码标签 | `go/v2.27.0`（暂存，尚未创建） |
 | 层级 | Core (reference) |
-| 契约 | `SPEC_VERSION` `0.4.0` |
+| 契约 | `SPEC_VERSION` `0.5.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/go/) / [English](https://axisvela.github.io/praxo-core/) |
 | 许可证 | MIT |
 
